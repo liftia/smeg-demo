@@ -1,0 +1,30 @@
+{
+  "category": "reservation",
+  "fields": [
+    {
+      "key": "name",
+      "value": "Yann Kerdraon",
+      "quote": "Yann Kerdraon"
+    },
+    {
+      "key": "covers",
+      "value": "3",
+      "quote": "Nous serons 3"
+    },
+    {
+      "key": "date",
+      "value": "jeudi 10 décembre",
+      "quote": "jeudi 10 décembre"
+    },
+    {
+      "key": "service",
+      "value": "dinner",
+      "quote": "au soir"
+    },
+    {
+      "key": "allergy",
+      "value": "sésame",
+      "quote": "sésame"
+    }
+  ]
+}

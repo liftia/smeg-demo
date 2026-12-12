@@ -1,0 +1,17 @@
+{
+  "id": "E04",
+  "title": "Groupe de 7, vendredi soir",
+  "mail": {
+    "from": "Agnès Roux <agnes.roux@client.example>",
+    "subject": "Pot de départ",
+    "date": "Mon, 07 Dec 2026 10:00:00 +0100",
+    "body": "Bonjour,\n\nNous serons 7 vendredi 11 décembre au soir pour un pot de départ.\nAvez-vous une table pour nous tous ?\n\nAgnès Roux"
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "manager-review",
+    "fields": {
+      "covers": "7"
+    }
+  }
+}

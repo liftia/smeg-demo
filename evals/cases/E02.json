@@ -1,0 +1,15 @@
+{
+  "id": "E02",
+  "title": "Mail 04 : six « samedi prochain », allergie",
+  "mail": {
+    "inbox": 4
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "propose-other-service",
+    "fields": {
+      "covers": "6",
+      "allergy": "arachide"
+    }
+  }
+}

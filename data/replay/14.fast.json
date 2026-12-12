@@ -1,0 +1,20 @@
+{
+  "category": "reservation",
+  "fields": [
+    {
+      "key": "covers",
+      "value": "4",
+      "quote": "4 personnes"
+    },
+    {
+      "key": "date",
+      "value": "samedi 12 décembre",
+      "quote": "samedi 12 décembre"
+    },
+    {
+      "key": "service",
+      "value": "dinner",
+      "quote": "vers 20 h"
+    }
+  ]
+}

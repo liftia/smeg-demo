@@ -1,0 +1,15 @@
+{
+  "id": "E12",
+  "title": "Une demande sans nombre de couverts",
+  "mail": {
+    "from": "Camille Petit <c.petit@client.example>",
+    "subject": "Mercredi soir",
+    "date": "Mon, 07 Dec 2026 10:00:00 +0100",
+    "body": "Bonjour,\n\nJe voudrais réserver mercredi 9 décembre au soir.\n\nMerci,\nCamille Petit"
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "manager-review",
+    "fields": {}
+  }
+}

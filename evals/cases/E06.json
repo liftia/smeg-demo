@@ -1,0 +1,17 @@
+{
+  "id": "E06",
+  "title": "Un lundi (fermé)",
+  "mail": {
+    "from": "Nadia Benali <n.benali@client.example>",
+    "subject": "Lundi soir",
+    "date": "Sun, 06 Dec 2026 19:00:00 +0100",
+    "body": "Bonjour,\n\nAuriez-vous une table pour 2 lundi 7 décembre au soir ?\n\nMerci,\nNadia Benali"
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "refuse",
+    "fields": {
+      "covers": "2"
+    }
+  }
+}

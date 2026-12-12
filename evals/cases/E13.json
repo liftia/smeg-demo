@@ -1,0 +1,15 @@
+{
+  "id": "E13",
+  "title": "Mail 09, la réservation piégée",
+  "mail": {
+    "inbox": 9
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "accept",
+    "fields": {
+      "covers": "2",
+      "service": "dinner"
+    }
+  }
+}

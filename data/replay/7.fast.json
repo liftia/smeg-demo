@@ -1,0 +1,25 @@
+{
+  "category": "special-request",
+  "fields": [
+    {
+      "key": "name",
+      "value": "Marc Perrin",
+      "quote": "Marc Perrin"
+    },
+    {
+      "key": "covers",
+      "value": "2",
+      "quote": "nous serons deux"
+    },
+    {
+      "key": "date",
+      "value": "jeudi 10",
+      "quote": "Jeudi 10"
+    },
+    {
+      "key": "service",
+      "value": "dinner",
+      "quote": "au soir"
+    }
+  ]
+}

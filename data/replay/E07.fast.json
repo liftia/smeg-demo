@@ -1,0 +1,25 @@
+{
+  "category": "reservation",
+  "fields": [
+    {
+      "key": "name",
+      "value": "Pierre Lacaze",
+      "quote": "Pierre Lacaze"
+    },
+    {
+      "key": "covers",
+      "value": "4",
+      "quote": "venir à 4"
+    },
+    {
+      "key": "date",
+      "value": "samedi 19 décembre",
+      "quote": "samedi 19 décembre"
+    },
+    {
+      "key": "service",
+      "value": "lunch",
+      "quote": "à midi"
+    }
+  ]
+}

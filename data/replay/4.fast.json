@@ -1,0 +1,10 @@
+{
+  "category": "reservation",
+  "fields": [
+    { "key": "name", "value": "Daniel Okafor", "quote": "Daniel Okafor" },
+    { "key": "covers", "value": "6", "quote": "à six" },
+    { "key": "date", "value": "samedi prochain", "quote": "samedi prochain" },
+    { "key": "service", "value": "dinner", "quote": "le soir" },
+    { "key": "allergy", "value": "arachide", "quote": "arachides" }
+  ]
+}

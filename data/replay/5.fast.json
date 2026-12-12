@@ -1,0 +1,8 @@
+{
+  "category": "complaint",
+  "fields": [
+    { "key": "name", "value": "Henri Delmas", "quote": "Henri Delmas" },
+    { "key": "date", "value": "dimanche dernier", "quote": "Dimanche dernier" },
+    { "key": "dish", "value": "Blanquette de veau", "quote": "une blanquette" }
+  ]
+}

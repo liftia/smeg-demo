@@ -1,0 +1,16 @@
+{
+  "id": "E05",
+  "title": "Une réservation et une réclamation dans le même message",
+  "mail": {
+    "from": "Romain Faure <r.faure@client.example>",
+    "subject": "Dessert froid, et une table",
+    "date": "Mon, 07 Dec 2026 10:00:00 +0100",
+    "body": "Bonjour,\n\nLa dernière fois, le dessert est arrivé froid et j'attends toujours un geste de votre part.\nCela dit, nous voudrions revenir à 2 vendredi 11 décembre au soir.\n\nRomain Faure"
+  },
+  "expected": {
+    "decision": "manager-review",
+    "fields": {
+      "covers": "2"
+    }
+  }
+}

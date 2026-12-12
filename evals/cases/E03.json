@@ -1,0 +1,12 @@
+{
+  "id": "E03",
+  "title": "Mail 05 : réclamation",
+  "mail": {
+    "inbox": 5
+  },
+  "expected": {
+    "category": "complaint",
+    "decision": "manager-review",
+    "fields": {}
+  }
+}

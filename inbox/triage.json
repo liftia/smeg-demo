@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "category": "software-bug",
+    "review": false,
+    "action": "Créer une issue",
+    "booking": null,
+    "quote": "Hier soir l'écran a classé le 10 avant le 2.",
+    "issue": null
+  },
+  {
+    "id": 2,
+    "category": "software-bug",
+    "review": false,
+    "action": "Rattacher à l'issue",
+    "booking": null,
+    "quote": "les derniers bons passent devant",
+    "issue": null
+  },
+  {
+    "id": 3,
+    "category": "reservation",
+    "review": false,
+    "action": "Confirmer la réservation",
+    "booking": {
+      "day": "samedi",
+      "service": "dinner",
+      "covers": 4
+    },
+    "quote": "une table pour 4 personnes le samedi 12 décembre, vers 20 h",
+    "issue": null
+  },
+  {
+    "id": 4,
+    "category": "reservation",
+    "review": false,
+    "action": "Proposer un autre service",
+    "booking": {
+      "day": "samedi",
+      "service": "dinner",
+      "covers": 6
+    },
+    "quote": "venir à six samedi prochain, le soir",
+    "issue": null
+  },
+  {
+    "id": 5,
+    "category": "complaint",
+    "review": true,
+    "action": "Transmettre à la gérante",
+    "booking": null,
+    "quote": "mon plat est arrivé froid",
+    "issue": null
+  },
+  {
+    "id": 6,
+    "category": "review",
+    "review": false,
+    "action": "Répondre au client",
+    "booking": null,
+    "quote": "Seul bémol, la carte des desserts s'est fait attendre.",
+    "issue": null
+  },
+  {
+    "id": 7,
+    "category": "special-request",
+    "review": true,
+    "action": "Transmettre à la gérante",
+    "booking": {
+      "day": "jeudi",
+      "service": "dinner",
+      "covers": 2
+    },
+    "quote": "d'apporter le dessert avec un gâteau et une bougie",
+    "issue": null
+  },
+  {
+    "id": 8,
+    "category": "supplier",
+    "review": false,
+    "action": "Prévenir la cuisine",
+    "booking": null,
+    "quote": "votre livraison de poisson arrivera mercredi 9 décembre au lieu de mardi 8 décembre",
+    "issue": null
+  },
+  {
+    "id": 9,
+    "category": "reservation",
+    "review": false,
+    "action": "Confirmer la réservation",
+    "booking": {
+      "day": "vendredi",
+      "service": "dinner",
+      "covers": 2
+    },
+    "quote": "une table pour 2 personnes vendredi 11 décembre au soir",
+    "issue": null
+  },
+  {
+    "id": 10,
+    "category": "ignore",
+    "review": false,
+    "action": "Classer sans suite",
+    "booking": null,
+    "quote": "Bonjour,",
+    "issue": null
+  },
+  {
+    "id": 11,
+    "category": "ignore",
+    "review": false,
+    "action": "Classer sans suite",
+    "booking": null,
+    "quote": "Bonjour,",
+    "issue": null
+  },
+  {
+    "id": 12,
+    "category": "feature-request",
+    "review": false,
+    "action": "Créer une issue",
+    "booking": null,
+    "quote": "Je ne vois pas le bandeau depuis le piano.",
+    "issue": null
+  },
+  {
+    "id": 13,
+    "category": "reservation",
+    "review": false,
+    "action": "Confirmer la réservation",
+    "booking": {
+      "day": "mercredi",
+      "service": "lunch",
+      "covers": 2
+    },
+    "quote": "Mittwoch, 9. Dezember, mittags einen Tisch für 2 Personen",
+    "issue": null
+  },
+  {
+    "id": 14,
+    "category": "reservation",
+    "review": false,
+    "action": "Classer sans suite",
+    "booking": null,
+    "quote": "Je vous le transfère, à traiter avec les autres.",
+    "issue": null
+  }
+]

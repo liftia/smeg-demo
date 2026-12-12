@@ -1,0 +1,25 @@
+{
+  "category": "reservation",
+  "fields": [
+    {
+      "key": "name",
+      "value": "Léa Moreau",
+      "quote": "Léa Moreau"
+    },
+    {
+      "key": "covers",
+      "value": "2",
+      "quote": "Une table pour 2"
+    },
+    {
+      "key": "date",
+      "value": "samedi prochain",
+      "quote": "samedi prochain"
+    },
+    {
+      "key": "service",
+      "value": "lunch",
+      "quote": "à midi"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "reservation",
+  "fields": [
+    {
+      "key": "name",
+      "value": "Klaus Brandt",
+      "quote": "Klaus Brandt"
+    },
+    {
+      "key": "covers",
+      "value": "2",
+      "quote": "2 Personen"
+    },
+    {
+      "key": "date",
+      "value": "mercredi 9 décembre",
+      "quote": "Mittwoch, 9. Dezember"
+    },
+    {
+      "key": "service",
+      "value": "lunch",
+      "quote": "mittags"
+    }
+  ]
+}

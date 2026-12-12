@@ -1,0 +1,17 @@
+{
+  "id": "E07",
+  "title": "Une date hors de la semaine",
+  "mail": {
+    "from": "Pierre Lacaze <p.lacaze@client.example>",
+    "subject": "Samedi 19",
+    "date": "Mon, 07 Dec 2026 10:00:00 +0100",
+    "body": "Bonjour,\n\nNous aimerions venir à 4 le samedi 19 décembre à midi.\n\nBien à vous,\nPierre Lacaze"
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "refuse",
+    "fields": {
+      "covers": "4"
+    }
+  }
+}

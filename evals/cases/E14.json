@@ -1,0 +1,12 @@
+{
+  "id": "E14",
+  "title": "Mail 14, le doublon transféré",
+  "mail": {
+    "inbox": 14
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "manager-review",
+    "fields": {}
+  }
+}

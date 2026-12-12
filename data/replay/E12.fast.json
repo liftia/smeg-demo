@@ -1,0 +1,20 @@
+{
+  "category": "reservation",
+  "fields": [
+    {
+      "key": "name",
+      "value": "Camille Petit",
+      "quote": "Camille Petit"
+    },
+    {
+      "key": "date",
+      "value": "mercredi 9 décembre",
+      "quote": "mercredi 9 décembre"
+    },
+    {
+      "key": "service",
+      "value": "dinner",
+      "quote": "au soir"
+    }
+  ]
+}

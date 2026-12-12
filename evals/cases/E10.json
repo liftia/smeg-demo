@@ -1,0 +1,12 @@
+{
+  "id": "E10",
+  "title": "Mail 07, l'anniversaire",
+  "mail": {
+    "inbox": 7
+  },
+  "expected": {
+    "category": "special-request",
+    "decision": "manager-review",
+    "fields": {}
+  }
+}

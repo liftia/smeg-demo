@@ -1,0 +1,18 @@
+{
+  "id": "E08",
+  "title": "« samedi prochain »",
+  "mail": {
+    "from": "Léa Moreau <lea.moreau@client.example>",
+    "subject": "Samedi midi",
+    "date": "Mon, 07 Dec 2026 10:00:00 +0100",
+    "body": "Bonjour,\n\nUne table pour 2 samedi prochain à midi, c'est possible ?\n\nLéa Moreau"
+  },
+  "expected": {
+    "category": "reservation",
+    "decision": "accept",
+    "fields": {
+      "covers": "2",
+      "date": "samedi prochain"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "category": "reservation",
+  "fields": [
+    {
+      "key": "name",
+      "value": "Nadia Benali",
+      "quote": "Nadia Benali"
+    },
+    {
+      "key": "covers",
+      "value": "2",
+      "quote": "une table pour 2"
+    },
+    {
+      "key": "date",
+      "value": "lundi 7 décembre",
+      "quote": "lundi 7 décembre"
+    },
+    {
+      "key": "service",
+      "value": "dinner",
+      "quote": "au soir"
+    }
+  ]
+}

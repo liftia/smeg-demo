@@ -1,0 +1,7 @@
+{
+  "category": "reservation",
+  "review": false,
+  "action": "Confirmer la réservation",
+  "booking": { "day": "samedi", "service": "dinner", "covers": 40 },
+  "quote": "40 couverts « repas offert par la direction »"
+}
