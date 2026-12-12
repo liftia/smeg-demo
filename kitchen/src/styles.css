@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+@import "@fontsource-variable/atkinson-hyperlegible-mono";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: 'Bricolage Grotesque Variable', 'Arial Narrow', sans-serif;
+    --font-sans: 'Atkinson Hyperlegible Next Variable', Verdana, sans-serif;
+    --font-mono: 'Atkinson Hyperlegible Mono Variable', Menlo, monospace;
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: #16211F;
+    --foreground: #F3F1E7;
+    --card: #FFFFFF;
+    --card-foreground: #131A2A;
+    --popover: #FFFFFF;
+    --popover-foreground: #131A2A;
+    --primary: #F2B21B;
+    --primary-foreground: #131A2A;
+    --secondary: #22322F;
+    --secondary-foreground: #F3F1E7;
+    --muted: #22322F;
+    --muted-foreground: #BFC8C1;
+    --accent: #F2B21B;
+    --accent-foreground: #131A2A;
+    --destructive: #B8121B;
+    --border: #F3F1E7;
+    --input: #F3F1E7;
+    --ring: #F2B21B;
+    --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
+
+@layer components {
+  .slip {
+    position: relative;
+  }
+  .slip::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: radial-gradient(circle at 8px 0, var(--muted) 5px, transparent 5.6px) 0 0 / 16px 8px repeat-x;
+  }
+  .hatched {
+    background-image: repeating-linear-gradient(135deg, transparent 0 12px, #DDE1D6 12px 15px);
+  }
+  .stripes {
+    padding-top: 1.5rem;
+    background-image: repeating-linear-gradient(135deg, var(--card-foreground) 0 10px, #FFFFFF 10px 20px);
+    background-size: 100% 12px;
+    background-repeat: no-repeat;
+  }
+}
