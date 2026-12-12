@@ -10,9 +10,11 @@ Hono, `node:sqlite` en mémoire, TypeScript exécuté directement par Node, test
 
 ## Installer
 
+Forkez https://github.com/liftia/smeg-demo sur votre compte GitHub, puis clonez votre fork :
+
 ```
-git clone https://github.com/liftia/smeg-api-demo.git
-cd smeg-api-demo
+git clone https://github.com/<votre-compte>/smeg-demo.git
+cd smeg-demo
 npm run preflight
 ```
 
